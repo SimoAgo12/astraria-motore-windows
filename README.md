@@ -17,3 +17,8 @@ Le modifiche di Astraria (nome, marchio, opzioni di costruzione) sono tutte in q
 
 ## Licenza
 Il codice del motore resta sotto **MPL 2.0** (e le licenze delle librerie incluse, elencate nel motore). «Collabora», «Collabora Online» e «LibreOffice» sono marchi dei rispettivi proprietari e non sono usati come nome di questo prodotto.
+## Licenza
+- Gli script e le modifiche di questo kit (`*.ps1`, `*.sh`, `modifiche/`): **MPL 2.0**, come il motore.
+- Il motore costruito resta sotto **MPL 2.0** e le licenze delle librerie incluse (elencate nel motore).
+- La cartella **`marchio/`** (logo, icone e nome di Astraria e Siderea) **non** è open source: © 2026 Siderea · SimoAgo12, tutti i diritti riservati. Chi ricostruisce il motore per un altro prodotto deve usare un marchio suo.
+- «Collabora», «Collabora Online» e «LibreOffice» sono marchi dei rispettivi proprietari.
