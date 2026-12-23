@@ -1,0 +1,20 @@
+Motore di Astraria per Windows — Siderea · creato da SimoAgo12
+================================================================
+
+Questo motore è costruito dal codice sorgente open source di:
+  - LibreOffice Technology / Collabora Office (cartella engine/)  — Mozilla Public License 2.0
+  - Collabora Online (interfaccia web e collegamento)              — Mozilla Public License 2.0
+  - librerie di terze parti incluse nel motore, ognuna con la sua licenza
+    (elenco completo: file THIRDPARTYLICENSES e license.html nella cartella del motore)
+
+Sorgente ufficiale usato:
+  https://gerrit.collaboraoffice.com/online        etichetta cp-26.04.6-4
+  https://gerrit.collaboraoffice.com/translations  etichetta cp-26.04.6-4
+
+Modifiche di Astraria (nomi, marchio, opzioni di costruzione):
+  pubblicate insieme a questo file, nel kit «motore-astraria-windows»
+  (repository GitHub di SimoAgo12).
+
+Il codice sotto MPL 2.0 resta sotto MPL 2.0: chi riceve il motore può avere il sorgente
+dai link qui sopra. «Collabora», «Collabora Online» e «LibreOffice» sono marchi dei rispettivi
+proprietari e non sono usati come nome di questo prodotto.
